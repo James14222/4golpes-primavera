@@ -71,7 +71,8 @@
   .pod .psub{font-size:.62rem;color:var(--dim)}
   .pod.p1{padding-top:20px;border-color:var(--gold);background:linear-gradient(180deg,rgba(244,206,106,.14),var(--card))}
   .rk-pos{font-weight:900;color:var(--dim);width:28px}
-  tr.rk-nocalif td{background:rgba(255,255,255,.07);opacity:.6;font-style:italic}
+  tr.rk-nocalif td{background:rgba(160,170,165,.22);opacity:.6;font-style:italic}
+  .rk-sello{position:absolute;top:12px;right:12px;transform:rotate(4deg);border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;padding:3px 9px;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75;background:rgba(244,206,106,.06);pointer-events:none}
   .rk-nota{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.07);font-size:.8rem;color:var(--dim)}
   .rk-name{font-weight:700}
   .rk-pts{font-weight:900;color:var(--gold)}
@@ -297,7 +298,7 @@ const INV_NODE = "copa-invierno-huanguelen";
 /* ===================================================================== */
 
 const MIN_PJ = 8; // partidos mínimos para competir por el campeonato (Primavera)
-const APP_VERSION = "2.21"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
+const APP_VERSION = "2.22"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
 const ADMIN_PIN = "1234";   // clave admin de 4 dígitos
 let isAdmin = false;
 
@@ -493,9 +494,10 @@ function renderRankingHtml(sk){
   const rows=Object.entries(st).map(([id,s])=>({id,...s})).filter(r=>r.pj>0).sort((a,b)=> (b.pts/b.pj)-(a.pts/a.pj) || b.pts-a.pts || b.hoyos-a.hoyos);
   if(!rows.length) return '<div class="card"><div class="empty"><span class="big">🏆</span>El ranking está esperando la primera partida.</div></div>';
   let html='';
-  if(rows.length>=2){ const medals=['🥇','🥈','🥉']; const order=rows.length>=3?[1,0,2]:[1,0]; html+='<div class="podium">'+order.map(i=>{ const r=rows[i]; if(!r) return ''; return '<div class="pod '+(i===0?'p1':'')+'"><div class="medal">'+medals[i]+'</div><div class="pname">'+esc(r.name)+'</div><div class="ppts">'+(r.pts/r.pj).toFixed(1)+'</div><div class="psub">'+r.pj+' PJ · '+r.pts+' pts</div></div>'; }).join('')+'</div>'; }
+  const podRows = sk==='cur' ? rows.filter(r=>r.pj>=MIN_PJ) : rows; // al podio solo entran quienes cumplen el mínimo
+  if(podRows.length>=2){ const medals=['🥇','🥈','🥉']; const order=podRows.length>=3?[1,0,2]:[1,0]; html+='<div class="podium">'+order.map(i=>{ const r=podRows[i]; if(!r) return ''; return '<div class="pod '+(i===0?'p1':'')+'"><div class="medal">'+medals[i]+'</div><div class="pname">'+esc(r.name)+'</div><div class="ppts">'+(r.pts/r.pj).toFixed(1)+'</div><div class="psub">'+r.pj+' PJ · '+r.pts+' pts</div></div>'; }).join('')+'</div>'; }
   const titulo = sk==='inv' ? '🏆 Ranking Copa Invierno' : '🏆 Ranking Copa Primavera';
-  html+='<div class="card"><h2>'+titulo+'</h2><p class="muted" style="margin-bottom:10px">Ordenado por promedio de puntos por partida.</p><table><tr><th></th><th>Jugador</th><th class="num">PJ</th><th class="num">Pts</th><th class="num">Prom</th></tr>'+
+  html+='<div class="card" style="position:relative">'+(sk==='cur'?'<div class="rk-sello">Torneo finalizado</div>':'')+'<h2>'+titulo+'</h2><p class="muted" style="margin-bottom:10px">Ordenado por promedio de puntos por partida.</p><table><tr><th></th><th>Jugador</th><th class="num">PJ</th><th class="num">Pts</th><th class="num">Prom</th></tr>'+
     rows.map((r,i)=>'<tr'+(sk==='cur'&&r.pj<MIN_PJ?' class="rk-nocalif"':'')+'><td class="rk-pos">'+(i+1)+'</td><td class="rk-name">'+esc(r.name)+(r.handicap&&r.dropped?' <span style="color:var(--gold);font-size:.7rem">⚖️-'+r.dropped+'</span>':'')+'</td><td class="num">'+r.pj+'</td><td class="num">'+r.pts+'</td><td class="num rk-pts">'+(r.pts/r.pj).toFixed(1)+'</td></tr>').join('')+'</table>'+(sk==='cur'&&rows.some(r=>r.pj<MIN_PJ)?'<div class="rk-nota">Los jugadores sombreados no alcanzaron la cantidad mínima de '+MIN_PJ+' partidos jugados; por no cumplir con ese mínimo, su puntaje no compite para el campeonato.</div>':'')+'</div>';
   return html;
 }
