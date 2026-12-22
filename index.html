@@ -298,7 +298,9 @@ const INV_NODE = "copa-invierno-huanguelen";
 /* ===================================================================== */
 
 const MIN_PJ = 8; // partidos mínimos para competir por el campeonato (Primavera)
-const APP_VERSION = "2.22"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
+const FIN_PRIMAVERA = "2026-12-21T03:00:00.000Z"; // cierre del torneo: 21/12/2026 00:00 (Argentina). Las partidas desde ahí no cuentan.
+function cutMatches(o){ const r={}; Object.keys(o||{}).forEach(k=>{ const m=o[k]; if(m && (m.date||"")<FIN_PRIMAVERA) r[k]=m; }); return r; }
+const APP_VERSION = "2.23"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
 const ADMIN_PIN = "1234";   // clave admin de 4 dígitos
 let isAdmin = false;
 
@@ -368,7 +370,7 @@ function initData(){
     try{
       firebase.initializeApp(FIREBASE_CONFIG);
       fdb = firebase.database().ref(DB_NODE);
-      fdb.on('value', snap => { const v=snap.val()||{}; DB={ players:v.players||{}, matches:v.matches||{}, handicap:v.handicap||{}, live:v.live||null }; renderAll(); });
+      fdb.on('value', snap => { const v=snap.val()||{}; DB={ players:v.players||{}, matches:cutMatches(v.matches), handicap:v.handicap||{}, live:v.live||null }; renderAll(); });
       online = true;
       const c=document.getElementById('conn'); c.className='conn on'; c.innerHTML='<b>●</b> online';
       return;
