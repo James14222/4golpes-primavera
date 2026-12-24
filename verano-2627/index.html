@@ -3,53 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<meta name="theme-color" content="#0a2016">
+<meta name="theme-color" content="#071426">
 <title>Golf 3 Golpes · Abierto Verano 26/27</title>
 <style>
   :root{
-    --bg:#0a2016; --card:#0f2c1f; --card2:#153a29; --line:#215038;
-    --txt:#f1f7f1; --dim:#9bb6a4;
-    --coral:#eaba4d; --coral-dk:#cf9a2c; --pink:#f4ce6a; --gold:#f4ce6a;
-    --red:#f87171; --blue:#5ab0ff; --orange:#fbbf24; --green:#5fe0a0;
+    --bg:#071426; --card:#0d203b; --card2:#142d4f; --line:#25466f;
+    --txt:#f0f6ff; --dim:#9db3d4;
+    --coral:#5aa7f0; --coral-dk:#2f7fd1; --pink:#8cc8ff; --gold:#8cc8ff;
+    --red:#f87171; --blue:#6f86f5; --orange:#5ab0ff; --green:#7ef0ff;
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{font-size:16px}
   body{background:
-      radial-gradient(680px 380px at 92% -8%,rgba(244,206,106,.16),transparent 60%),
-      radial-gradient(620px 420px at -10% 8%,rgba(95,224,160,.10),transparent 58%),
+      radial-gradient(680px 380px at 92% -8%,rgba(140,200,255,.16),transparent 60%),
+      radial-gradient(620px 420px at -10% 8%,rgba(126,240,255,.10),transparent 58%),
       var(--bg);
     background-attachment:fixed;color:var(--txt);
     font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding-bottom:100px;min-height:100vh}
-  header{background:linear-gradient(135deg,#0f3d28 0%,#0b5a33 52%,#0a2016 100%);
+  header{background:linear-gradient(135deg,#10305c 0%,#164a8a 52%,#071426 100%);
     padding:18px 16px 16px;display:flex;align-items:center;gap:13px;
-    border-bottom:1px solid #1c6b3f;box-shadow:0 8px 24px rgba(0,0,0,.5);position:relative;overflow:hidden}
-  header::after{content:"";position:absolute;inset:0;background:radial-gradient(320px 170px at 15% -20%,rgba(244,206,106,.28),transparent 70%);pointer-events:none}
+    border-bottom:1px solid #2763a8;box-shadow:0 8px 24px rgba(0,0,0,.5);position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;inset:0;background:radial-gradient(320px 170px at 15% -20%,rgba(140,200,255,.28),transparent 70%);pointer-events:none}
   .logo{width:66px;height:66px;flex:none;border-radius:12px;filter:drop-shadow(0 5px 12px rgba(0,0,0,.55))}
-  .brand h1{font-size:1.6rem;font-weight:900;letter-spacing:.5px;line-height:1;color:#fff6dd;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+  .brand h1{font-size:1.6rem;font-weight:900;letter-spacing:.5px;line-height:1;color:#eef6ff;text-shadow:0 2px 8px rgba(0,0,0,.45)}
   .brand h1 sup{color:var(--gold);font-size:.9rem}
-  .brand .tag{font-size:.64rem;color:#d9c79a;letter-spacing:.12em;text-transform:uppercase;margin-top:4px;font-weight:700}
+  .brand .tag{font-size:.64rem;color:#a9c9ee;letter-spacing:.12em;text-transform:uppercase;margin-top:4px;font-weight:700}
   .cup{margin-left:auto;text-align:right}
-  .cup .badge{display:inline-block;background:rgba(244,206,106,.16);border:1px solid rgba(244,206,106,.5);color:#f6e4b0;font-size:.6rem;font-weight:800;letter-spacing:.04em;padding:4px 9px;border-radius:99px;text-transform:uppercase}
-  .cup .conn{display:block;font-size:.62rem;margin-top:6px;color:#a9c1b1}
+  .cup .badge{display:inline-block;background:rgba(140,200,255,.16);border:1px solid rgba(140,200,255,.5);color:#cfe6ff;font-size:.6rem;font-weight:800;letter-spacing:.04em;padding:4px 9px;border-radius:99px;text-transform:uppercase}
+  .cup .conn{display:block;font-size:.62rem;margin-top:6px;color:#abc0e0}
   .cup .conn b{font-weight:800}
-  .conn.on b{color:#5fe0a0} .conn.off b{color:#f4ce6a}
-  .admin-toggle{background:rgba(255,255,255,.08);border:1px solid rgba(244,206,106,.5);color:#f6e4b0;font-size:.62rem;font-weight:800;padding:5px 10px;border-radius:99px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;margin-top:6px}
-  .admin-toggle.on{background:var(--gold);color:#123020;border-color:var(--gold)}
-  #app-ver{display:block;font-size:.58rem;color:#6f8a79;margin-top:5px}
-  nav{position:fixed;bottom:0;left:0;right:0;background:#0b2418eb;backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;z-index:50;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(0,0,0,.4)}
+  .conn.on b{color:#7ef0ff} .conn.off b{color:#8cc8ff}
+  .admin-toggle{background:rgba(255,255,255,.08);border:1px solid rgba(140,200,255,.5);color:#cfe6ff;font-size:.62rem;font-weight:800;padding:5px 10px;border-radius:99px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;margin-top:6px}
+  .admin-toggle.on{background:var(--gold);color:#102a4d;border-color:var(--gold)}
+  #app-ver{display:block;font-size:.58rem;color:#6b83a8;margin-top:5px}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#0a1a32eb;backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;z-index:50;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(0,0,0,.4)}
   nav button{flex:1;background:none;border:none;color:var(--dim);font-size:.66rem;font-weight:700;padding:10px 1px 9px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
   nav button .ic{font-size:1.7rem;line-height:1.15}
   nav button.act{color:var(--gold)}
-  nav button.act .ic{background:rgba(244,206,106,.16);border-radius:14px;padding:3px 12px;box-shadow:inset 0 0 0 1px rgba(244,206,106,.4)}
+  nav button.act .ic{background:rgba(140,200,255,.16);border-radius:14px;padding:3px 12px;box-shadow:inset 0 0 0 1px rgba(140,200,255,.4)}
   main{padding:14px 14px 20px;max-width:640px;margin:0 auto}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 10px 26px rgba(0,0,0,.4)}
-  .livecard{border-color:var(--gold);background:linear-gradient(180deg,rgba(244,206,106,.08),var(--card))}
+  .livecard{border-color:var(--gold);background:linear-gradient(180deg,rgba(140,200,255,.08),var(--card))}
   .pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold);animation:pu 1.2s infinite;margin-right:4px}
   @keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.8)}}
   h2{font-size:1.05rem;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
   h3{font-size:.85rem;font-weight:800;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin:14px 0 8px}
   .muted{color:var(--dim);font-size:.82rem;line-height:1.5}
-  .btn{display:block;width:100%;border:none;border-radius:14px;padding:15px;font-size:1rem;font-weight:800;cursor:pointer;color:#123020;background:linear-gradient(135deg,#f4ce6a,#cf9a2c);box-shadow:0 6px 16px rgba(207,154,44,.4)}
+  .btn{display:block;width:100%;border:none;border-radius:14px;padding:15px;font-size:1rem;font-weight:800;cursor:pointer;color:#102a4d;background:linear-gradient(135deg,#8cc8ff,#2f7fd1);box-shadow:0 6px 16px rgba(47,127,209,.4)}
   .btn:disabled{opacity:.4;box-shadow:none}
   .btn.ghost{background:var(--card2);color:var(--txt);box-shadow:none;border:1px solid var(--line)}
   .btn.danger{background:none;color:var(--red);box-shadow:none;border:1px solid #7f3a3a}
@@ -57,7 +57,7 @@
   .row .btn{flex:1}
   table{width:100%;border-collapse:collapse;font-size:.82rem}
   th{color:var(--dim);font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;text-align:left;padding:6px 6px;border-bottom:2px solid var(--line)}
-  td{padding:9px 6px;border-bottom:1px solid #17402b}
+  td{padding:9px 6px;border-bottom:1px solid #183459}
   tr:last-child td{border-bottom:none}
   .num{text-align:right;font-variant-numeric:tabular-nums}
   th.num{text-align:right}
@@ -69,57 +69,57 @@
   .pod .pname{font-weight:800;font-size:.86rem;margin:4px 0 2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .pod .ppts{font-size:1.15rem;font-weight:900;color:var(--gold)}
   .pod .psub{font-size:.62rem;color:var(--dim)}
-  .pod.p1{padding-top:20px;border-color:var(--gold);background:linear-gradient(180deg,rgba(244,206,106,.14),var(--card))}
+  .pod.p1{padding-top:20px;border-color:var(--gold);background:linear-gradient(180deg,rgba(140,200,255,.14),var(--card))}
   .rk-pos{font-weight:900;color:var(--dim);width:28px}
-  tr.rk-nocalif td{background:rgba(160,170,165,.22);opacity:.6;font-style:italic}
-  .rk-sello{position:absolute;top:12px;right:12px;transform:rotate(4deg);border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;padding:3px 9px;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75;background:rgba(244,206,106,.06);pointer-events:none}
+  tr.rk-nocalif td{background:rgba(150,170,200,.22);opacity:.6;font-style:italic}
+  .rk-sello{position:absolute;top:12px;right:12px;transform:rotate(4deg);border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;padding:3px 9px;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75;background:rgba(140,200,255,.06);pointer-events:none}
   .rk-nota{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.07);font-size:.8rem;color:var(--dim)}
   .rk-name{font-weight:700}
   .rk-pts{font-weight:900;color:var(--gold)}
   .addrow{display:flex;gap:8px;margin-bottom:14px}
   .addrow input{flex:1;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px;color:var(--txt);font-size:1rem}
   .addrow input:focus{outline:none;border-color:var(--gold)}
-  .addrow button{background:var(--gold);border:none;border-radius:12px;width:52px;font-size:1.5rem;font-weight:800;color:#123020;cursor:pointer}
-  .pl-item{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid #17402b}
+  .addrow button{background:var(--gold);border:none;border-radius:12px;width:52px;font-size:1.5rem;font-weight:800;color:#102a4d;cursor:pointer}
+  .pl-item{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid #183459}
   .pl-item:last-child{border-bottom:none}
   .avatar{width:38px;height:38px;border-radius:50%;background:var(--card2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--gold);flex:none}
   .pl-item .nm{font-weight:700;flex:1}
   .pl-item .sub{font-size:.68rem;color:var(--dim)}
-  .del{background:none;border:none;color:#6f8a79;font-size:1.05rem;cursor:pointer;padding:6px}
+  .del{background:none;border:none;color:#6b83a8;font-size:1.05rem;cursor:pointer;padding:6px}
   .hc-btn{background:none;border:1px solid var(--line);color:var(--dim);font-size:1rem;cursor:pointer;padding:5px 8px;border-radius:10px;margin-right:4px}
-  .hc-btn.on{border-color:var(--gold);color:var(--gold);background:rgba(244,206,106,.14)}
+  .hc-btn.on{border-color:var(--gold);color:var(--gold);background:rgba(140,200,255,.14)}
   .sel-item{display:flex;align-items:center;gap:10px;padding:12px 8px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;background:var(--card2)}
-  .sel-item.on{border-color:var(--gold);background:rgba(244,206,106,.10)}
-  .sel-item .ord{margin-left:auto;background:var(--gold);color:#123020;font-weight:900;font-size:.72rem;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .sel-item.on{border-color:var(--gold);background:rgba(140,200,255,.10)}
+  .sel-item .ord{margin-left:auto;background:var(--gold);color:#102a4d;font-weight:900;font-size:.72rem;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
   .prog{display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;font-weight:800;margin-bottom:12px}
   .prog b{color:var(--gold);font-size:2rem;font-weight:900;line-height:1;margin:0 3px}
-  .turn{background:linear-gradient(135deg,#0f3d28,#0b5a33);border:1px solid #1c6b3f;border-radius:16px;padding:14px;text-align:center;margin-bottom:12px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
-  .turn .who{font-size:1.3rem;font-weight:900;color:#fff6dd}
-  .turn .what{font-size:.72rem;color:#d9c79a;text-transform:uppercase;letter-spacing:.1em;margin-top:2px;font-weight:700}
+  .turn{background:linear-gradient(135deg,#10305c,#164a8a);border:1px solid #2763a8;border-radius:16px;padding:14px;text-align:center;margin-bottom:12px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+  .turn .who{font-size:1.3rem;font-weight:900;color:#eef6ff}
+  .turn .what{font-size:.72rem;color:#a9c9ee;text-transform:uppercase;letter-spacing:.1em;margin-top:2px;font-weight:700}
   .breadcrumb{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:6px;min-height:26px}
   .bc{font-size:.66rem;font-weight:800;padding:4px 8px;border-radius:99px;background:var(--card2);border:1px solid var(--line);color:var(--dim)}
   .bc b{color:var(--txt)}
   .glabel{font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin:12px 0 8px;color:var(--gold)}
   .zones{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-  .zone{border:2px solid var(--line);background:linear-gradient(180deg,#153a29,#0f2c1f);border-radius:14px;padding:12px 4px;text-align:center;cursor:pointer;transition:transform .06s;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+  .zone{border:2px solid var(--line);background:linear-gradient(180deg,#142d4f,#0d203b);border-radius:14px;padding:12px 4px;text-align:center;cursor:pointer;transition:transform .06s;box-shadow:0 4px 10px rgba(0,0,0,.35)}
   .zone:active{transform:scale(.94)}
   .zone .sym{font-size:1.7rem;display:block;line-height:1.2}
   .zone .zn{font-size:.6rem;font-weight:800;letter-spacing:.04em;display:block;margin-top:3px;color:var(--txt)}
   .zone .zp{font-size:.72rem;font-weight:900;display:block;margin-top:2px}
-  .z-fuera .zp{color:var(--red)} .z-circulo .zp{color:var(--blue)} .z-cuadrado .zp{color:var(--orange)} .z-hoyo .zp{color:var(--green)}
+  .z-fuera .zp{color:#8796b3} .z-circulo .zp{color:var(--blue)} .z-cuadrado .zp{color:var(--orange)} .z-hoyo .zp{color:var(--green)}
   .balldots{display:flex;gap:6px;justify-content:center;margin-top:10px}
   .dot{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.18)}
-  .dot.done{background:#f4ce6a} .dot.cur{background:#fff6dd;transform:scale(1.25)}
+  .dot.done{background:#8cc8ff} .dot.cur{background:#eef6ff;transform:scale(1.25)}
   .liveboard td,.liveboard th{padding:7px 4px}
   .lead{color:var(--gold);font-weight:900}
   .ptable td:first-child{display:flex;align-items:center;gap:8px;font-weight:700}
   .chip{display:inline-flex;width:30px;height:30px;border-radius:9px;align-items:center;justify-content:center;font-size:1rem;background:var(--card2);border:1px solid var(--line)}
   .bigpts{font-weight:900;font-size:.95rem}
   .step{display:flex;gap:10px;margin-bottom:12px}
-  .step .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#123020;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.8rem}
-  .step p{font-size:.85rem;line-height:1.5;color:#c7d8cc}
+  .step .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#102a4d;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+  .step p{font-size:.85rem;line-height:1.5;color:#c8d8f0}
   .step p b{color:var(--txt)}
-  .winline{background:rgba(244,206,106,.12);border:1px solid var(--gold);border-radius:12px;padding:12px;text-align:center;font-weight:800;color:#f6e4b0;margin-bottom:12px}
+  .winline{background:rgba(140,200,255,.12);border:1px solid var(--gold);border-radius:12px;padding:12px;text-align:center;font-weight:800;color:#cfe6ff;margin-bottom:12px}
   .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
   .modal{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;width:100%;max-width:340px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
   .modal h3{color:var(--txt);font-size:1.05rem;text-transform:none;letter-spacing:0;margin-bottom:6px;text-align:center}
@@ -130,11 +130,11 @@
   @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
   /* overlay consulta Invierno */
   .inv-overlay{position:fixed;inset:0;z-index:80;background:var(--bg);display:flex;flex-direction:column}
-  .inv-bar{display:flex;align-items:center;gap:12px;padding:12px 14px;background:linear-gradient(135deg,#0f3d28,#0b5a33);border-bottom:1px solid #1c6b3f;box-shadow:0 4px 14px rgba(0,0,0,.4)}
-  .inv-bar .inv-title{font-weight:800;color:#fff6dd}
-  .inv-bar .inv-title small{display:block;font-size:.62rem;color:#d9c79a;text-transform:uppercase;letter-spacing:.1em}
+  .inv-bar{display:flex;align-items:center;gap:12px;padding:12px 14px;background:linear-gradient(135deg,#10305c,#164a8a);border-bottom:1px solid #2763a8;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+  .inv-bar .inv-title{font-weight:800;color:#eef6ff}
+  .inv-bar .inv-title small{display:block;font-size:.62rem;color:#a9c9ee;text-transform:uppercase;letter-spacing:.1em}
   .inv-scroll{flex:1;overflow-y:auto;padding:14px;max-width:640px;margin:0 auto;width:100%}
-  .inv-badge{display:inline-block;background:rgba(90,176,255,.14);border:1px solid rgba(90,176,255,.4);color:#8fcaff;font-size:.66rem;font-weight:800;padding:5px 10px;border-radius:99px;margin-bottom:12px}
+  .inv-badge{display:inline-block;background:rgba(111,134,245,.14);border:1px solid rgba(111,134,245,.4);color:#a9b8ff;font-size:.66rem;font-weight:800;padding:5px 10px;border-radius:99px;margin-bottom:12px}
   body::before{content:"";position:fixed;inset:0;background:url('logo-verano.png') no-repeat center center;background-size:min(150vw,780px);opacity:.06;pointer-events:none;z-index:0}
   header,main{position:relative;z-index:1}
   .hidden{display:none!important}
@@ -220,15 +220,15 @@
     <div class="card">
       <h2>🎯 El campo</h2>
       <svg viewBox="0 0 300 190" style="width:100%;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="190" fill="#08301e"/>
-        <ellipse cx="150" cy="97" rx="88" ry="72" fill="rgba(90,176,255,.10)" stroke="#5ab0ff" stroke-width="2.5" stroke-dasharray="6 4"/>
-        <rect x="105" y="60" width="90" height="74" fill="rgba(251,191,36,.14)" stroke="#fbbf24" stroke-width="2.5" rx="3"/>
-        <circle cx="150" cy="104" r="10" fill="#06120c" stroke="#5fe0a0" stroke-width="2"/>
-        <line x1="150" y1="104" x2="150" y2="52" stroke="#f4ce6a" stroke-width="2.5"/>
-        <path d="M150 52 L176 60 L150 68 Z" fill="#f4ce6a"/>
-        <text x="150" y="182" fill="#5ab0ff" font-size="11" text-anchor="middle" font-weight="800">CÍRCULO</text>
-        <text x="150" y="47" fill="#fbbf24" font-size="11" text-anchor="middle" font-weight="800">CUADRADO</text>
-        <text x="170" y="112" fill="#5fe0a0" font-size="10" font-weight="800">HOYO</text>
+        <rect width="300" height="190" fill="#0a1f3d"/>
+        <ellipse cx="150" cy="97" rx="88" ry="72" fill="rgba(111,134,245,.10)" stroke="#6f86f5" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <rect x="105" y="60" width="90" height="74" fill="rgba(90,176,255,.14)" stroke="#5ab0ff" stroke-width="2.5" rx="3"/>
+        <circle cx="150" cy="104" r="10" fill="#040b17" stroke="#7ef0ff" stroke-width="2"/>
+        <line x1="150" y1="104" x2="150" y2="52" stroke="#8cc8ff" stroke-width="2.5"/>
+        <path d="M150 52 L176 60 L150 68 Z" fill="#8cc8ff"/>
+        <text x="150" y="182" fill="#6f86f5" font-size="11" text-anchor="middle" font-weight="800">CÍRCULO</text>
+        <text x="150" y="47" fill="#5ab0ff" font-size="11" text-anchor="middle" font-weight="800">CUADRADO</text>
+        <text x="170" y="112" fill="#7ef0ff" font-size="10" font-weight="800">HOYO</text>
       </svg>
       <p class="muted" style="margin-top:10px">En el medio hay un <b style="color:var(--blue)">círculo</b> mayor, adentro un <b style="color:var(--orange)">cuadrado</b> más chico y en el centro el <b style="color:var(--green)">hoyo</b>. Se emboca con palo y pelota de golf.</p>
     </div>
@@ -244,7 +244,7 @@
       <h2>🧮 Puntajes por golpe y zona</h2>
       <div style="overflow-x:auto"><table class="ptable">
         <tr><th>Zona</th><th class="num">Golpe 1</th><th class="num">Golpe 2</th><th class="num">Golpe 3</th></tr>
-        <tr><td><span class="chip">✕</span> Fuera</td><td class="num bigpts" style="color:var(--red)">0</td><td class="num bigpts" style="color:var(--red)">0</td><td class="num bigpts" style="color:var(--red)">0</td></tr>
+        <tr><td><span class="chip">✕</span> Fuera</td><td class="num bigpts" style="color:#8796b3">0</td><td class="num bigpts" style="color:#8796b3">0</td><td class="num bigpts" style="color:#8796b3">0</td></tr>
         <tr><td><span class="chip">◯</span> Círculo</td><td class="num bigpts" style="color:var(--blue)">2</td><td class="num bigpts" style="color:var(--blue)">1</td><td class="num bigpts" style="color:var(--blue)">0</td></tr>
         <tr><td><span class="chip">◻</span> Cuadrado</td><td class="num bigpts" style="color:var(--orange)">6</td><td class="num bigpts" style="color:var(--orange)">3</td><td class="num bigpts" style="color:var(--orange)">1</td></tr>
         <tr><td><span class="chip">⛳</span> Hoyo</td><td class="num bigpts" style="color:var(--green)">18</td><td class="num bigpts" style="color:var(--green)">9</td><td class="num bigpts" style="color:var(--green)">3</td></tr>
@@ -301,7 +301,7 @@ const INV_NODE = "copa-invierno-huanguelen";
 const FIN_PRIMAVERA = "2026-12-21T03:00:00.000Z"; // cierre de Primavera 26: 21/12/2026 00:00 (Argentina)
 function cutMatches(o){ const r={}; Object.keys(o||{}).forEach(k=>{ const m=o[k]; if(m && (m.date||"")<FIN_PRIMAVERA) r[k]=m; }); return r; }
 const MIN_PJ = 8; // partidos mínimos para competir por el campeonato (Primavera)
-const APP_VERSION = "1.00"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
+const APP_VERSION = "1.01"; // X.YZ — Z: retoques · Y: cambios medianos · X: cambios grandes
 const ADMIN_PIN = "1234";   // clave admin de 4 dígitos
 let isAdmin = false;
 
@@ -564,14 +564,14 @@ function cancelMatch(){ if(game && game.idx>0 && !confirm('¿Descartar la partid
 function zoneMapSvg(zc, title){
   const tot=zc.fuera+zc.circulo+zc.cuadrado+zc.hoyo; const pct=k=> tot?Math.round(100*zc[k]/tot):0; const heat=k=> tot?(zc[k]/tot)*0.55:0;
   return '<div style="flex:1;min-width:120px"><div style="text-align:center;font-size:.62rem;font-weight:800;letter-spacing:.06em;color:var(--dim);margin-bottom:4px">'+title+' · '+tot+'</div><svg viewBox="0 0 160 132" style="width:100%">'+
-    '<rect width="160" height="132" rx="12" fill="#08301e"/>'+
-    '<ellipse cx="80" cy="70" rx="58" ry="42" fill="rgba(90,176,255,'+heat('circulo')+')" stroke="#5ab0ff" stroke-width="1.5" stroke-dasharray="5 3"/>'+
-    '<path d="M80 38 L118 70 L80 102 L42 70 Z" fill="rgba(251,191,36,'+heat('cuadrado')+')" stroke="#fbbf24" stroke-width="1.5"/>'+
-    '<ellipse cx="80" cy="76" rx="12" ry="6" fill="#06120c" stroke="rgba(95,224,160,'+(0.35+heat('hoyo'))+')" stroke-width="2.5"/>'+
-    '<text x="15" y="24" fill="#f87171" font-size="17" font-weight="900">'+pct('fuera')+'%</text><text x="15" y="34" fill="#f87171" font-size="8" opacity=".8">'+zc.fuera+'</text>'+
-    '<text x="31" y="73" fill="#5ab0ff" font-size="17" font-weight="900" text-anchor="middle">'+pct('circulo')+'%</text><text x="31" y="83" fill="#5ab0ff" font-size="8" opacity=".8" text-anchor="middle">'+zc.circulo+'</text>'+
-    '<text x="80" y="57" fill="#fbbf24" font-size="17" font-weight="900" text-anchor="middle">'+pct('cuadrado')+'%</text><text x="80" y="66" fill="#fbbf24" font-size="8" opacity=".8" text-anchor="middle">'+zc.cuadrado+'</text>'+
-    '<text x="80" y="80" fill="#eafff2" font-size="9" font-weight="800" text-anchor="middle">'+zc.hoyo+'</text><text x="80" y="99" fill="#5fe0a0" font-size="17" font-weight="900" text-anchor="middle">'+pct('hoyo')+'%</text>'+
+    '<rect width="160" height="132" rx="12" fill="#0a1f3d"/>'+
+    '<ellipse cx="80" cy="70" rx="58" ry="42" fill="rgba(111,134,245,'+heat('circulo')+')" stroke="#6f86f5" stroke-width="1.5" stroke-dasharray="5 3"/>'+
+    '<path d="M80 38 L118 70 L80 102 L42 70 Z" fill="rgba(90,176,255,'+heat('cuadrado')+')" stroke="#5ab0ff" stroke-width="1.5"/>'+
+    '<ellipse cx="80" cy="76" rx="12" ry="6" fill="#040b17" stroke="rgba(126,240,255,'+(0.35+heat('hoyo'))+')" stroke-width="2.5"/>'+
+    '<text x="15" y="24" fill="#8796b3" font-size="17" font-weight="900">'+pct('fuera')+'%</text><text x="15" y="34" fill="#8796b3" font-size="8" opacity=".8">'+zc.fuera+'</text>'+
+    '<text x="31" y="73" fill="#6f86f5" font-size="17" font-weight="900" text-anchor="middle">'+pct('circulo')+'%</text><text x="31" y="83" fill="#6f86f5" font-size="8" opacity=".8" text-anchor="middle">'+zc.circulo+'</text>'+
+    '<text x="80" y="57" fill="#5ab0ff" font-size="17" font-weight="900" text-anchor="middle">'+pct('cuadrado')+'%</text><text x="80" y="66" fill="#5ab0ff" font-size="8" opacity=".8" text-anchor="middle">'+zc.cuadrado+'</text>'+
+    '<text x="80" y="80" fill="#eaf4ff" font-size="9" font-weight="800" text-anchor="middle">'+zc.hoyo+'</text><text x="80" y="99" fill="#7ef0ff" font-size="17" font-weight="900" text-anchor="middle">'+pct('hoyo')+'%</text>'+
     '</svg></div>';
 }
 
@@ -619,11 +619,11 @@ function evoChartSvg(pid,sk){
   const niceMax=Math.max(10,Math.ceil(Math.max(...arr.map(a=>a.total),1)/10)*10);
   const xF=i=> n>1?padL+i*plotW/(n-1):padL+plotW/2; const yF=v=>padT+plotH*(1-v/niceMax); const avg=arr.reduce((a,x)=>a+x.total,0)/n;
   let s='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%">';
-  [0,0.5,1].forEach(f=>{ const v=Math.round(niceMax*f), y=yF(v); s+='<line x1="'+padL+'" y1="'+y+'" x2="'+(W-padR)+'" y2="'+y+'" stroke="#215038" stroke-width="1"/><text x="2" y="'+(y+3)+'" fill="#9bb6a4" font-size="8">'+v+'</text>'; });
-  let prev=''; arr.forEach((a,i)=>{ if(a.ym!==prev){ const x=xF(i); if(i>0) s+='<line x1="'+x+'" y1="'+padT+'" x2="'+x+'" y2="'+(padT+plotH)+'" stroke="#1a4530" stroke-width="1" stroke-dasharray="2 3"/>'; s+='<text x="'+x+'" y="'+(H-10)+'" fill="#9bb6a4" font-size="8" text-anchor="middle">'+ymLabel(a.ym)+'</text>'; prev=a.ym; } });
-  const ya=yF(avg); s+='<line x1="'+padL+'" y1="'+ya+'" x2="'+(W-padR)+'" y2="'+ya+'" stroke="#6f8a79" stroke-width="1" stroke-dasharray="4 3"/><text x="'+(W-padR)+'" y="'+(ya-3)+'" fill="#9bb6a4" font-size="8" text-anchor="end">prom '+avg.toFixed(1)+'</text>';
-  if(n>1){ s+='<polyline points="'+arr.map((a,i)=>xF(i)+','+yF(a.total)).join(' ')+'" fill="none" stroke="#f4ce6a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>'; }
-  arr.forEach((a,i)=> s+='<circle cx="'+xF(i)+'" cy="'+yF(a.total)+'" r="3.4" fill="#f4ce6a"/>');
+  [0,0.5,1].forEach(f=>{ const v=Math.round(niceMax*f), y=yF(v); s+='<line x1="'+padL+'" y1="'+y+'" x2="'+(W-padR)+'" y2="'+y+'" stroke="#25466f" stroke-width="1"/><text x="2" y="'+(y+3)+'" fill="#9db3d4" font-size="8">'+v+'</text>'; });
+  let prev=''; arr.forEach((a,i)=>{ if(a.ym!==prev){ const x=xF(i); if(i>0) s+='<line x1="'+x+'" y1="'+padT+'" x2="'+x+'" y2="'+(padT+plotH)+'" stroke="#1c3a63" stroke-width="1" stroke-dasharray="2 3"/>'; s+='<text x="'+x+'" y="'+(H-10)+'" fill="#9db3d4" font-size="8" text-anchor="middle">'+ymLabel(a.ym)+'</text>'; prev=a.ym; } });
+  const ya=yF(avg); s+='<line x1="'+padL+'" y1="'+ya+'" x2="'+(W-padR)+'" y2="'+ya+'" stroke="#6b83a8" stroke-width="1" stroke-dasharray="4 3"/><text x="'+(W-padR)+'" y="'+(ya-3)+'" fill="#9db3d4" font-size="8" text-anchor="end">prom '+avg.toFixed(1)+'</text>';
+  if(n>1){ s+='<polyline points="'+arr.map((a,i)=>xF(i)+','+yF(a.total)).join(' ')+'" fill="none" stroke="#8cc8ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>'; }
+  arr.forEach((a,i)=> s+='<circle cx="'+xF(i)+'" cy="'+yF(a.total)+'" r="3.4" fill="#8cc8ff"/>');
   s+='</svg>'; const best=Math.max(...arr.map(a=>a.total)), worst=Math.min(...arr.map(a=>a.total)), last=arr[n-1].total;
   s+='<p class="muted" style="margin-top:6px;font-size:.72rem">'+n+' partidos (sin descartados por hándicap) · mejor '+best+' · peor '+worst+' · último '+last+' · promedio '+avg.toFixed(1)+'</p>'; return s;
 }
@@ -670,13 +670,13 @@ function renderStatsHtml(sk){
   const hcomp=rows.map(r=>({name:r.name, hoyoPts:r.hoyoPts, hDirect:r.hDirect, hf:r.hByFuera, hc:r.hByCirc, hq:r.hByCuad, hoyos:r.hoyos})).filter(r=>r.hoyoPts>0).sort((a,b)=>b.hoyoPts-a.hoyoPts||b.hoyos-a.hoyos);
   html+='<div class="card" style="overflow-x:auto"><h2>🕳️ Competencia por Hoyo</h2>';
   if(ctx.hoyoMode==='invierno'){
-    html+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px"><span style="background:rgba(95,224,160,.16);border:1px solid rgba(95,224,160,.4);color:#5fe0a0;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">⛳ en golpe 1 = 18</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde afuera = 9</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde círculo = 3</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde cuadrado = 1</span></div>';
+    html+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px"><span style="background:rgba(126,240,255,.16);border:1px solid rgba(126,240,255,.4);color:#7ef0ff;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">⛳ en golpe 1 = 18</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde afuera = 9</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde círculo = 3</span><span style="background:var(--card2);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde cuadrado = 1</span></div>';
     if(!hcomp.length){ html+='<div class="empty" style="padding:18px">Todavía nadie embocó ningún hoyo.</div>'; }
-    else { const medals=['🥇','🥈','🥉']; html+='<table><tr><th></th><th>Jugador</th><th class="num" style="color:#5fe0a0">Directo</th><th class="num" style="color:#f87171">Afuera</th><th class="num" style="color:#5ab0ff">Círc.</th><th class="num" style="color:#fbbf24">Cuad.</th><th class="num">Total ⛳</th><th class="num">Puntos</th></tr>'+hcomp.map((r,i)=>'<tr><td class="rk-pos">'+(medals[i]||(i+1))+'</td><td class="rk-name">'+esc(r.name)+'</td><td class="num" style="color:#5fe0a0">'+r.hDirect+'</td><td class="num" style="color:#f87171">'+r.hf+'</td><td class="num" style="color:#5ab0ff">'+r.hc+'</td><td class="num" style="color:#fbbf24">'+r.hq+'</td><td class="num">'+r.hoyos+'</td><td class="num rk-pts">'+r.hoyoPts+'</td></tr>').join('')+'</table><p class="muted" style="margin-top:8px">Directo: hoyo en el Golpe 1 (18). Afuera/Círc./Cuad.: hoyo en el Golpe 2 según desde dónde venía la pelota (9/3/1).</p>'; }
+    else { const medals=['🥇','🥈','🥉']; html+='<table><tr><th></th><th>Jugador</th><th class="num" style="color:#7ef0ff">Directo</th><th class="num" style="color:#8796b3">Afuera</th><th class="num" style="color:#6f86f5">Círc.</th><th class="num" style="color:#5ab0ff">Cuad.</th><th class="num">Total ⛳</th><th class="num">Puntos</th></tr>'+hcomp.map((r,i)=>'<tr><td class="rk-pos">'+(medals[i]||(i+1))+'</td><td class="rk-name">'+esc(r.name)+'</td><td class="num" style="color:#7ef0ff">'+r.hDirect+'</td><td class="num" style="color:#8796b3">'+r.hf+'</td><td class="num" style="color:#6f86f5">'+r.hc+'</td><td class="num" style="color:#5ab0ff">'+r.hq+'</td><td class="num">'+r.hoyos+'</td><td class="num rk-pts">'+r.hoyoPts+'</td></tr>').join('')+'</table><p class="muted" style="margin-top:8px">Directo: hoyo en el Golpe 1 (18). Afuera/Círc./Cuad.: hoyo en el Golpe 2 según desde dónde venía la pelota (9/3/1).</p>'; }
   } else {
-    html+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px"><span style="background:rgba(248,113,113,.16);border:1px solid rgba(248,113,113,.4);color:#f87171;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde afuera = 9</span><span style="background:rgba(90,176,255,.16);border:1px solid rgba(90,176,255,.4);color:#5ab0ff;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde círculo = 3</span><span style="background:rgba(251,191,36,.16);border:1px solid rgba(251,191,36,.4);color:#fbbf24;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde cuadrado = 1</span></div>';
+    html+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px"><span style="background:rgba(135,150,179,.16);border:1px solid rgba(135,150,179,.4);color:#8796b3;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde afuera = 9</span><span style="background:rgba(111,134,245,.16);border:1px solid rgba(111,134,245,.4);color:#6f86f5;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde círculo = 3</span><span style="background:rgba(90,176,255,.16);border:1px solid rgba(90,176,255,.4);color:#5ab0ff;font-size:.68rem;font-weight:800;padding:4px 8px;border-radius:99px">desde cuadrado = 1</span></div>';
     if(!hcomp.length){ html+='<div class="empty" style="padding:18px">Todavía nadie embocó ningún hoyo.</div>'; }
-    else { const medals=['🥇','🥈','🥉']; html+='<table><tr><th></th><th>Jugador</th><th class="num" style="color:#f87171">Afuera</th><th class="num" style="color:#5ab0ff">Círc.</th><th class="num" style="color:#fbbf24">Cuad.</th><th class="num">Total ⛳</th><th class="num">Puntos</th></tr>'+hcomp.map((r,i)=>'<tr><td class="rk-pos">'+(medals[i]||(i+1))+'</td><td class="rk-name">'+esc(r.name)+'</td><td class="num" style="color:#f87171">'+r.hf+'</td><td class="num" style="color:#5ab0ff">'+r.hc+'</td><td class="num" style="color:#fbbf24">'+r.hq+'</td><td class="num">'+r.hoyos+'</td><td class="num rk-pts">'+r.hoyoPts+'</td></tr>').join('')+'</table><p class="muted" style="margin-top:8px">Afuera / Círc. / Cuad.: hoyos según desde dónde venía la pelota. Puntos 9/3/1 (a la inversa de la general). El hoyo directo del Golpe 1 cuenta como "desde afuera".</p>'; }
+    else { const medals=['🥇','🥈','🥉']; html+='<table><tr><th></th><th>Jugador</th><th class="num" style="color:#8796b3">Afuera</th><th class="num" style="color:#6f86f5">Círc.</th><th class="num" style="color:#5ab0ff">Cuad.</th><th class="num">Total ⛳</th><th class="num">Puntos</th></tr>'+hcomp.map((r,i)=>'<tr><td class="rk-pos">'+(medals[i]||(i+1))+'</td><td class="rk-name">'+esc(r.name)+'</td><td class="num" style="color:#8796b3">'+r.hf+'</td><td class="num" style="color:#6f86f5">'+r.hc+'</td><td class="num" style="color:#5ab0ff">'+r.hq+'</td><td class="num">'+r.hoyos+'</td><td class="num rk-pts">'+r.hoyoPts+'</td></tr>').join('')+'</table><p class="muted" style="margin-top:8px">Afuera / Círc. / Cuad.: hoyos según desde dónde venía la pelota. Puntos 9/3/1 (a la inversa de la general). El hoyo directo del Golpe 1 cuenta como "desde afuera".</p>'; }
   }
   html+='</div>';
 
